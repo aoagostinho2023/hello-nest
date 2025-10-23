@@ -1,0 +1,15 @@
+GET http://localhost:3000
+
+
+####
+
+
+GET http://localhost:3000/imc
+
+###
+POST http://localhost:3000/imc/calcular
+Content-Type: application/json
+{
+    "weight": 70,
+    "height": 1.75
+}
